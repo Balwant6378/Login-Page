@@ -4,7 +4,7 @@ const Logo = () => {
   return (
     <div className={css["logo-container"]}>
       <img className={css["logo-img"]} src={logo} alt="" />
-      <p>E Spurt</p>
+      <p className={css["site-name"]}>E Spurt</p>
     </div>
   );
 };
