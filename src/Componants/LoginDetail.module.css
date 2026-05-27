@@ -1,0 +1,9 @@
+.login-detail-container{
+  height: 80%;
+  width: 35%;
+  background-color: white;
+  /* border: 1px solid black; */
+  border-radius: 20px;
+  margin-left: 10%;
+  margin-top: 50px;
+}
