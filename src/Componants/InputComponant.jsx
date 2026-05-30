@@ -1,26 +1,26 @@
-import css from "./InputComponant.module.css";
-import gphoto from "./gphoto.png";
-import fphoto from "./fphoto.png";
+import css from "./style/InputComponant.module.css";
+import gphoto from "../assets/gphoto.png";
+import fphoto from "../assets/fphoto.png";
 
-const InputComponant = () => {
+const InputComponant = ({ handleChangeEmail, handleChangePass }) => {
   return (
     <>
       <h3>Welcome Back</h3>
       <p className={css["text"]}>please login to your account</p>
-      <div>
-        <input
-          className={`col-12 ${css["input1"]}`}
-          type="text"
-          placeholder="Enter your Email"
-        />
-        <input
-          className={`col-12 ${css["input2"]}`}
-          type="password"
-          placeholder="Password"
-        />
-      </div>
+      <input
+        className={`col-12 ${css["input1"]}`}
+        type="email"
+        placeholder="Enter your Email"
+        onChange={handleChangeEmail}
+      />
+      <input
+        className={`col-12 ${css["input2"]}`}
+        type="password"
+        placeholder="Password"
+        onChange={handleChangePass}
+      />
       <p className={css["forget-pass"]}>Forget Password?</p>
-      <button type="submit" className={css["btn"]}>
+      <button className={css["btn"]} onClick={handleChangeEmail, handleChangePass}>
         Login
       </button>
       <p className={css["or-login"]}>
@@ -28,12 +28,11 @@ const InputComponant = () => {
       </p>
       <div className={css["btn-container"]}>
         <button className={css["Gbtn"]}>
-          {" "}
-          <img className={css["gimg"]} src={gphoto} alt="" srcset="" /> Google
+          <img className={css["gimg"]} src={gphoto} alt="" /> Google
         </button>
+        <a href=""></a>
         <button className={css["Fbtn"]}>
-          {" "}
-          <img className={css["fimg"]} src={fphoto} alt="" srcset="" />
+          <img className={css["fimg"]} src={fphoto} alt="" />
           Facebook
         </button>
       </div>
@@ -43,6 +42,7 @@ const InputComponant = () => {
           Signup
         </a>
       </p>
+      <p>{handleChangeEmail,handleChangePass}</p>
     </>
   );
 };

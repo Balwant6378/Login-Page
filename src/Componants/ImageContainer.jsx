@@ -1,5 +1,5 @@
-import css from "./ImageContainer.module.css";
-import image from "./image1.png";
+import css from "./style/ImageContainer.module.css";
+import image from "../assets/image1.png";
 const ImageContainer = () => {
   return (
     <div className={css["image-container"]}>
@@ -10,7 +10,7 @@ const ImageContainer = () => {
         Simplify your e-commerce management with our user-friendly admin
         deshboard
       </p>
-      <img className={css["img"]} src={image} alt="" />
+      <img className={css["image"]} src={image} alt="" />
     </div>
   );
 };

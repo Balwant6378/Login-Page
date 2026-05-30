@@ -4,14 +4,9 @@ import viteLogo from "./assets/vite.svg";
 import heroImg from "./assets/hero.png";
 import MainComponant from "./Componants/MainComponant";
 import css from "./App.module.css";
+import Container from "./Componants/Container";
 function App() {
-  return (
-    <>
-      <div className={css["main-container"]}>
-        <MainComponant></MainComponant>
-      </div>
-    </>
-  );
+  return <Container></Container>;
 }
 
 export default App;

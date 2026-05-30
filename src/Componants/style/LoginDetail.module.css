@@ -1,4 +1,4 @@
-.login-detail-container{
+.loginDetail{
   height: 80%;
   width: 35%;
   background-color: white;
@@ -6,4 +6,5 @@
   border-radius: 20px;
   margin-left: 10%;
   margin-top: 50px;
+  flex-wrap: wrap;
 }

@@ -1,5 +1,5 @@
-import logo from "./logo.png";
-import css from "./Logo.module.css";
+import logo from "../assets/logo.png";
+import css from "./style/Logo.module.css";
 const Logo = () => {
   return (
     <div className={css["logo-container"]}>
